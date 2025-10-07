@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --text-base: 1rem;
+  --text-color: #111827;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-color);
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 200px 200px 200px;
+  grid-gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.box {
+  background: #fb5012;
+  color: #ffffff;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.box:hover {
+  cursor: pointer;
+}
+
+.active {
+  background: #03fcba;
+  color: #414141;
+}
+
+.btn {
+  display: inline-block;
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  border: 1px solid transparent;
+  padding: .5rem .75rem;
+  font-size: 1rem;
+  line-height: 1.25;
+  border-radius: .25rem;
+  transition: all .15s ease-in-out;
+  cursor: pointer;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.btn-success {
+  color: #fff;
+  background-color: #28a745;
+  border-color: #28a745;
+}
+
+.btn-danger {
+  color: #fff;
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+label {
+  font-weight: 500;
+}
+
+input[type=text] {
+  border-radius: 0.5rem;
+  border: 1px solid rgb(209, 213, 219);
+  padding: 0.5rem 0.75rem;
+  font-size: .875rem;
+  background-color: rgb(249, 250, 251);
+}
+
+input[type=text]:focus {
+  background-color: white;
+}
